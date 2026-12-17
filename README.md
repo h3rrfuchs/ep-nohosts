@@ -2,7 +2,7 @@
 
 Eine täglich automatisch erzeugte Fassung von [EasyPrivacy](https://easylist.to/), aus der alle reinen Host-Regeln
 (`||tracker.example^`, auch mit `$third-party` o. ä.) entfernt sind. Gedacht als Ergänzung zu einem
-DNS-Filter wie NextDNS mit HaGeZi, der diese Hosts bereits sperrt.
+DNS-Filter wie NextDNS mit HaGeZi, der diese Hosts bereits sperrt, solange CNAME-Tracker aufgedeckt werden.
 
 Behalten werden:
 
