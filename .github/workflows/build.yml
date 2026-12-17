@@ -1,0 +1,48 @@
+name: EasyPrivacy ohne Hosts bauen
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # täglich 04:17 UTC
+  workflow_dispatch:        # manuell über den Actions-Tab
+
+# Standard: keinerlei Rechte. Der Job bekommt unten nur, was er braucht.
+permissions: {}
+
+concurrency:
+  group: build-easyprivacy-nohosts
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write       # nur zum Pushen der fertigen Liste
+    steps:
+      # Auf einen festen Commit gepinnt (nicht auf ein Tag, das sich verschieben lässt).
+      # Dependabot hält den Pin aktuell, siehe .github/dependabot.yml
+      - name: Repository auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Token nicht in .git/config speichern: Der Build-Schritt, der fremde Daten
+          # verarbeitet, hat so keinerlei Zugangsdaten. Gepusht wird erst im letzten Schritt.
+          persist-credentials: false
+
+      # Python ist auf dem Runner vorinstalliert, das Skript braucht nur die Standardbibliothek.
+      # -I = isolierter Modus: lädt keine Module aus dem Arbeitsverzeichnis oder aus PYTHON*-Variablen
+      - name: Liste bauen
+        run: python3 -I scripts/build_nohosts.py --out easyprivacy-nohosts.txt
+
+      - name: Committen und pushen, falls geändert
+        env:
+          GH_TOKEN: ${{ github.token }}   # kurzlebiges Token, nur für diesen Lauf gültig
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add easyprivacy-nohosts.txt
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Liste aktualisiert $(date -u +%Y-%m-%d)"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
