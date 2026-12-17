@@ -19,5 +19,15 @@ https://raw.githubusercontent.com/<BENUTZER>/<REPO>/main/easyprivacy-nohosts.txt
 
 ## Lizenz
 
-Die Filterregeln stammen von den EasyList-Autoren und stehen unter GPLv3 bzw. CC BY-SA 3.0
-(https://easylist.to/pages/licence.html). Diese Fassung ist automatisch verändert: Reine Host-Regeln wurden entfernt.
+**Filterliste (`easyprivacy-nohosts.txt`):** Bearbeitung von EasyPrivacy,
+Quelle: The EasyList authors (https://easylist.to/).
+Änderung: Reine Host-Regeln wurden automatisch entfernt.
+Lizenz: [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/)
+oder eine spätere Version. Original-Lizenz: https://easylist.to/pages/licence.html
+
+**Skript und Workflow:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/),
+siehe `LICENSE`. Frei verwendbar ohne Bedingungen.
+
+## Entstehung
+
+Skript und Workflow wurden mit Unterstützung von KI (Claude Opus 5.5 by Anthropic) erstellt.
