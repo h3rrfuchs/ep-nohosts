@@ -14,7 +14,7 @@ Behalten werden:
 ## Abonnieren
 
 ```
-https://raw.githubusercontent.com/<BENUTZER>/<REPO>/main/easyprivacy-nohosts.txt
+https://raw.githubusercontent.com/h3rrfuchs/ep-nohosts/main/easyprivacy-nohosts.txt
 ```
 
 ## Lizenz
