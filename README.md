@@ -26,7 +26,7 @@ Lizenz: [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/)
 oder eine spätere Version. Original-Lizenz: https://easylist.to/pages/licence.html
 
 **Skript und Workflow:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/),
-siehe `LICENSE`. Frei verwendbar ohne Bedingungen.
+siehe. Frei verwendbar ohne Bedingungen.
 
 ## Entstehung
 
