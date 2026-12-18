@@ -2,7 +2,7 @@ name: EasyPrivacy ohne Hosts bauen
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # täglich 04:17 UTC
+    - cron: "17 */6 * * *"   # alle 6 Stunden: 00:17, 06:17, 12:17, 18:17 UTC
   workflow_dispatch:        # manuell über den Actions-Tab
 
 # Standard: keinerlei Rechte. Der Job bekommt unten nur, was er braucht.
