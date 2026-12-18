@@ -146,7 +146,7 @@ def build(lines: list[str], source_url: str) -> tuple[list[str], int, int]:
         "! Title: EasyPrivacy (ohne Hosts)",
         f"! Version: {src_header.get('Version', 'unbekannt')}",
         f"! Last modified: {now}",
-        "! Expires: 1 day",
+        "! Expires: 6 hours",
         "! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.",
         f"! Source: {source_url}",
         f"! Source commit: {src_header.get('Commit', 'unbekannt')}",
