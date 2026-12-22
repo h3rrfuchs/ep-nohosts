@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyPrivacy (ohne Hosts)
-! Version: 202612220039
-! Last modified: 22 Dec 2026 00:45 UTC
+! Version: 202612221404
+! Last modified: 22 Dec 2026 14:16 UTC
 ! Expires: 6 hours
 ! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.
 ! Source: https://easylist.to/easylist/easyprivacy.txt
-! Source commit: 130203f002732b1e5d2e8d1953271ff7961ae956
+! Source commit: 880ce96134478368ae4a50261dda94a1dc5086da
 ! Original: EasyPrivacy by the EasyList authors – https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html (GPLv3 / CC BY-SA 3.0)
 ! Modified: reine Host-Regeln automatisch entfernt.
@@ -1223,6 +1223,7 @@
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
+/gtmetrics/*
 /gtmTracking.js
 /gv-analytics/riveted.js
 /h.gif?
@@ -3879,6 +3880,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
@@ -4183,6 +4185,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||dealerfire.com/analytics/
 ||debales.ai/api/analytic/
 ||debales.ai/ingest/
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivra.com/tracking/$third-party
 ||dell.com/TAG/tag.aspx?$third-party
 ||delvenetworks.com/player/plugins/analytics/
@@ -7476,6 +7479,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||weare.kueez.com/nvhc9u4gxsagNjgyMmY4ZDU0ODljNDJhNTU3MmVkN2Q1/
 ||web.snapchat.com/web-analytics-v2/web/events
 ||web.whatsapp.com/wam
+||webapi.tresorit.com/v1/weblogformdata/
 ||webbff.eu.4game.com/api/exporter/events
 ||webd-assets.cdn4dd.com/s.js$domain=doordash.com
 ||webmd.com/static/v/c?
