@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyPrivacy (ohne Hosts)
-! Version: 202612222312
-! Last modified: 22 Dec 2026 23:15 UTC
+! Version: 202612230602
+! Last modified: 23 Dec 2026 06:11 UTC
 ! Expires: 6 hours
 ! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.
 ! Source: https://easylist.to/easylist/easyprivacy.txt
-! Source commit: 6a58cf567a9d7fdc92b044752fa5e9bfcf6a9d87
+! Source commit: 1514918f7ef4d8afa5cf226e1481559395b553ae
 ! Original: EasyPrivacy by the EasyList authors – https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html (GPLv3 / CC BY-SA 3.0)
 ! Modified: reine Host-Regeln automatisch entfernt.
@@ -5885,6 +5885,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||webgozar.com/c.aspx*&t=counter
 ||webgozar.ir/c.aspx*&t=counter
 ! Polish
+||app.refericon.pl/api/campaigns/*/event
+||app.refericon.pl/api/campaigns/*/visit
 ||cafenews.pl/mpl/static/static.js?
 ||hypemarketing.pl/cdn/fhmm-tracker.js
 ||liczniki.org/hit.php
