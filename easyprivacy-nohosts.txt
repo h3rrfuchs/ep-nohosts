@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyPrivacy (ohne Hosts)
-! Version: 202612232301
-! Last modified: 23 Dec 2026 23:10 UTC
+! Version: 202612240609
+! Last modified: 24 Dec 2026 06:18 UTC
 ! Expires: 6 hours
 ! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.
 ! Source: https://easylist.to/easylist/easyprivacy.txt
-! Source commit: 79e5baa7a418b29abbec9944e29e3f12403c2257
+! Source commit: 64e4fcacb5db6561b22c9cbf9a5d1ab95c359831
 ! Original: EasyPrivacy by the EasyList authors – https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html (GPLv3 / CC BY-SA 3.0)
 ! Modified: reine Host-Regeln automatisch entfernt.
@@ -311,6 +311,7 @@
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -5075,6 +5076,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||static.myshlf.us/Affiliates/sms_aff_clicktrack-deciem.js
 ||static.rebelboost.com/tracking/
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||staticmoly.me/metric.php
 ||stats.externulls.com^$domain=beeg.com
 ||stats.live-video.net^$domain=kick.com
