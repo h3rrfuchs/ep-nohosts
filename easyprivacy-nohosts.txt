@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyPrivacy (ohne Hosts)
-! Version: 202612260552
-! Last modified: 26 Dec 2026 06:07 UTC
+! Version: 202612261313
+! Last modified: 26 Dec 2026 13:21 UTC
 ! Expires: 6 hours
 ! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.
 ! Source: https://easylist.to/easylist/easyprivacy.txt
-! Source commit: db9cf0b5a63b49886c392761995eef0a597dfc58
+! Source commit: fb3c0b362bae4777a504e297b8a2c101b6a9fc6c
 ! Original: EasyPrivacy by the EasyList authors – https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html (GPLv3 / CC BY-SA 3.0)
 ! Modified: reine Host-Regeln automatisch entfernt.
@@ -3616,6 +3616,7 @@ omni.soundestlink.com$image
 ! *** easylist:easyprivacy/easyprivacy_trackingservers_admiral.txt ***
 ! easyprivacy_trackingservers_admiral.txt
 ! Admiral
+||bathchannel.com
 ! Generic
 /htdocs/js/admiral/init.js
 ! Specific
@@ -6687,6 +6688,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||imgur.com/albumview.gif?
 ||imgur.com/imageview.gif?
 ||immoweb.be/*/track/
+||incogni.com/api/web-vitals
+||incogni.com/fpomup/
 ||indeed.com/cmp/_rpc/dwell-log?
 ||indeed.com/cmp/_rpc/flog
 ||indeed.com/cmp/_rpc/logentry
@@ -8931,6 +8934,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/
