@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyPrivacy (ohne Hosts)
-! Version: 202612251837
-! Last modified: 25 Dec 2026 18:47 UTC
+! Version: 202612260552
+! Last modified: 26 Dec 2026 06:07 UTC
 ! Expires: 6 hours
 ! Description: EasyPrivacy ohne reine Host-Regeln, zur Ergänzung eines DNS-Filters.
 ! Source: https://easylist.to/easylist/easyprivacy.txt
-! Source commit: b0cbee9b169bc7ceae1ea862435d1edac08cd9b2
+! Source commit: db9cf0b5a63b49886c392761995eef0a597dfc58
 ! Original: EasyPrivacy by the EasyList authors – https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html (GPLv3 / CC BY-SA 3.0)
 ! Modified: reine Host-Regeln automatisch entfernt.
@@ -1337,6 +1337,7 @@
 /index.track?
 /indextools.js
 /ingest/array/*/config.js
+/ingest/e/*$~third-party,xmlhttprequest
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
@@ -2272,7 +2273,7 @@
 /sluurpy_track.js
 /smart-pixel.min.js
 /smartpixel-1.js
-/smartpixel.$domain=~smartpixel.com|~smartpixel.tv
+/smartpixel.$domain=~smartpixel.com|~smartpixel.com.do|~smartpixel.tv
 /smartTag.bundle.js
 /smarttag/smarttag-
 /smetrics.*/b/ss/*
@@ -2867,6 +2868,7 @@
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-with-attribution.js
@@ -3019,6 +3021,7 @@
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
@@ -4238,6 +4241,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||egmontpublishing.dk/tracking/
 ||elpais.com/t.gif
 ||emarketeer.com/tracker/
+||embedo.cc/api/beacon
 ||emrld.ltd/collect
 ||emrldco.com/collect
 ||emrldtp.cc/collect
@@ -7780,6 +7784,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||kickstarter.com/Uy3R669N/init.js
 ||kiehls.com/IZ/PXG8ATFja1/init.js
 ||kiva.org/r3pNVz1F/init.js
+||kron4.com/CvbtpUrj/init.js
 ||ktla.com/CvbtpUrj/init.js
 ||lancome-usa.com/IZ/PXq99AlOxk/init.js
 ||lmtonline.com/413gkwMT/init.js
